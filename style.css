@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    font-family: sans-serif;
+}
+html,body{
+    display: grid;
+    height: 100%;
+    place-items: center;
+    justify-content: center;
+    background-color: #dde1e7;
+}
+.container{
+    background-color: #dde1e7;
+    padding: 25px;
+    border-radius: 3px;
+    box-shadow: -3px -3px 7px #ffff,
+                 3px  3px  5px rgba(94,104,121,0.288);
+}
+.container .pagination{
+    display: flex;
+    list-style: none;
+}
+.container .pagination li{
+    flex:1;
+    margin: 0 7px;
+     border-radius: 3px;
+    box-shadow: -3px -3px 7px #ffff,
+                 3px  3px  5px rgba(94,104,121,0.288);
+    background-color: #dde1e7;
+}
+.pagination li a {
+    font-size: 18px;
+    text-decoration: none;
+    color: #4d3252;
+    height: 45px;
+    width: 55px;
+    display: block;
+    line-height: 45px;
+
+
+}
+
+
+.pagination li.active{
+box-shadow: inset -3px -3px 7px #ffff,
+           inset 3px  3px  5px rgba(94,104,121,0.288);
+}
+
+.pagination li.active a{
+    font-size: 17px;
+    color:#6f6cde ;
+}
+
+.pagination li:last-child a{
+    width: 100px;
+}
+.pagination li:first-child a{
+    width: 120px;
+}
+.pagination li:last-child a{
+    padding-left: 25px;
+}
+.pagination li:first-child a{
+    padding-left: 25px;
+}
